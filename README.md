@@ -30,6 +30,12 @@ I'm a CS + AI student who enjoys digging into data, building intelligent systems
 </p>
 
 <br>
+### 📚 Currently Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-4F5B93?style=for-the-badge&logo=php&logoColor=white"/>
+</p>
 
 ### Streak
 
