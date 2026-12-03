@@ -29,18 +29,12 @@ I'm a CS + AI student who enjoys digging into data, building intelligent systems
   <img src="https://img.shields.io/badge/PHP-4F5B93?style=for-the-badge&logo=php&logoColor=white"/>
 </p>
 
-<br>
-### 📚 Currently Learning
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-4F5B93?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
 
 ### Streak
 
 <p align="center">
-  <!-- <img src="https://streak-stats.demolab.com/?user=Rupendra247&theme=react-dark&hide_border=true" /> -->
+  <! <img src="https://streak-stats.demolab.com/?user=Rupendra247&theme=react-dark&hide_border=true" /> -->
   <img src="https://github-readme-streak-stats-eight.vercel.app?user=Rupendra0777&theme=react-dark&hide_border=true" />
 </p>
 
